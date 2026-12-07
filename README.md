@@ -40,11 +40,11 @@ Shared instructional content now comes from Supabase, not an embedded JSON bank.
 
 | View | What it explains | Files |
 | --- | --- | --- |
-| Level 1: System context | Learners, the product, maintenance, and external services | [PNG](diagrams/backpocket-level-1-context.png) · [SVG](diagrams/backpocket-level-1-context.svg) |
-| Level 2: Containers | Browser frontend, managed authentication, REST API, and database | [PNG](diagrams/backpocket-level-2-containers.png) · [SVG](diagrams/backpocket-level-2-containers.svg) |
-| Level 3: Components | Logical responsibilities inside the browser app | [PNG](diagrams/backpocket-level-3-components.png) · [SVG](diagrams/backpocket-level-3-components.svg) |
+| Level 1: System context | Learners, the product, maintenance, and external services | [PNG](backpocket-level-1-context.png) |
+| Level 2: Containers | Browser frontend, managed authentication, REST API, and database | [PNG](backpocket-level-2-containers.png) |
+| Level 3: Components | Logical responsibilities inside the browser app | [PNG](backpocket-level-3-components.png) |
 
-The component boxes describe logical groups of existing functions, not separate modules or services that have already been implemented as separate files. Editable SVGs are included for all three diagrams; Levels 1 and 2 also include Graphviz `.dot` sources. Level 3 uses a manually routed layout to keep the labels clear. The diagrams follow the scope distinctions described by the [C4 model](https://c4model.com/diagrams).
+The component boxes describe logical groups of existing functions, not separate modules or services that have already been implemented as separate files. The three PNG diagrams are stored beside this README. Level 3 uses a manually routed layout to keep the labels clear. The diagrams follow the scope distinctions described by the [C4 model](https://c4model.com/diagrams).
 
 ### Database responsibilities
 
